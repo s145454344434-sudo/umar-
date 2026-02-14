@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Амир Темур — Великий Созидатель и Полководец</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #020617;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-gradient {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(2, 6, 23, 0.7), rgba(2, 6, 23, 0.8)), 
+                        url('https://uzbekistan.travel/storage/app/media/uploaded-files/temur.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(191, 149, 63, 0.2);
+            transition: all 0.4s ease;
+        }
+        .glass-card:hover {
+            border-color: #bf953f;
+            transform: translateY(-5px);
+        }
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #bf953f, transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. ПРИВЕТСТВИЕ (HERO) -->
+    <section class="h-screen flex items-center justify-center text-center hero-bg px-4">
+        <div data-aos="zoom-out" data-aos-duration="2000">
+            <h1 class="text-6xl md:text-9xl font-black gold-gradient mb-6">АМИР ТЕМУР</h1>
+            <p class="text-xl md:text-3xl tracking-[0.4em] uppercase text-gray-300 font-light">Великий полководец и основатель империи</p>
+            <div class="mt-12 flex justify-center gap-4">
+                <div class="w-16 h-1 bg-yellow-600"></div>
+                <p class="text-yellow-500 italic">"Сила в справедливости"</p>
+                <div class="w-16 h-1 bg-yellow-600"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. БИОГРАФИЯ (BIOGRAPHY) -->
+    <section class="py-24 container mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-5xl font-bold gold-gradient mb-8">Путь Великого Сахибкирана</h2>
+                <div class="space-y-6 text-lg text-gray-300 leading-relaxed">
+                    <p>
+                        Амир Темур (Тамерлан) родился <span class="text-yellow-500 font-bold">9 апреля 1336 года</span> в селе Ходжа-Ильгар, недалеко от города Кеш (ныне Шахрисабз). Его отец, Амир Тарагай, был влиятельным человеком из рода барласов.
+                    </p>
+                    <p>
+                        С юных лет Темур проявлял выдающиеся способности в военном искусстве, политике и управлении. В 1370 году он стал верховным правителем Мавераннахра, сделав своей столицей Самарканд.
+                    </p>
+                    <p>
+                        За 35 лет своего правления Темур создал огромную империю, простиравшуюся от границ Китая до Средиземного моря и от Дели до Москвы. Он вошел в историю как непобедимый полководец, не проигравший ни одного сражения.
+                    </p>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <img src="https://png.pngtree.com/png-clipart/20210908/ourlarge/pngtree-desert-silk-road-caravan-png-image_3879629.jpg" alt="Статуя Тамерлана" class="rounded-3xl shadow-2xl border-2 border-yellow-600/20">
+                <div class="absolute -top-6 -left-6 bg-yellow-600/10 p-12 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. УЛОЖЕНИЯ ТЕМУРА (TUZUKLAR) -->
+    <section class="py-24 bg-slate-900/40">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl text-center font-bold mb-16 gold-gradient" data-aos="fade-up">"Уложения Темура" (Tuzuk-i-Timuri)</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-3xl" data-aos="flip-left">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4">Справедливость</h3>
+                    <p class="text-gray-400 italic">"Дела государства я основывал на справедливости и законе, обеспечивая равные права для всех подданных."</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl" data-aos="flip-left" data-aos-delay="200">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4">Совет и Мешверет</h3>
+                    <p class="text-gray-400">Темур всегда советовался с учеными, шейхами и мудрыми визирями перед принятием важных государственных решений.</p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl" data-aos="flip-left" data-aos-delay="400">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4">Порядок в армии</h3>
+                    <p class="text-gray-400">Строгая дисциплина, десятичная система управления и забота о каждом воине сделали его армию лучшей в мире.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. КУЛЬТУРНОЕ НАСЛЕДИЕ (ARCHITECTURE) -->
+    <section class="py-24 container mx-auto px-6">
+        <h2 class="text-5xl font-bold text-center mb-16 gold-gradient" data-aos="fade-up">Великое Наследие Архитектуры</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Гур-Эмир -->
+            <div class="group relative overflow-hidden rounded-2xl h-96 shadow-xl" data-aos="zoom-in-up">
+                <img src="https://img.pac.ru/landmarks/512557/big/FAA173E8C0A880144BA044BB09998230.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black flex flex-col justify-end p-8">
+                    <h4 class="text-2xl font-bold text-yellow-500">Гур-Эмир</h4>
+                    <p class="text-sm text-gray-300 mt-2">Мавзолей Тамерлана и династии Тимуридов, шедевр исламского зодчества в Самарканде.</p>
+                </div>
+            </div>
+            <!-- Биби-Ханым -->
+            <div class="group relative overflow-hidden rounded-2xl h-96 shadow-xl" data-aos="zoom-in-up" data-aos-delay="200">
+                <img src="https://www.tourstouzbekistan.com/uploads/2021%20photos/Samarkand/Bibikhanum_mosque.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black flex flex-col justify-end p-8">
+                    <h4 class="text-2xl font-bold text-yellow-500">Мечеть Биби-Ханым</h4>
+                    <p class="text-sm text-gray-300 mt-2">Одна из самых больших мечетей того времени, построенная в честь любимой жены Темура.</p>
+                </div>
+            </div>
+            <!-- Ак-Сарай -->
+            <div class="group relative overflow-hidden rounded-2xl h-96 shadow-xl" data-aos="zoom-in-up" data-aos-delay="400">
+                <img src="https://www.uzbek-travel.com/images/uz/Landmarks/Shakhrisabz/Ak_Saray/8322350072_6718ec2f0d_b.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black flex flex-col justify-end p-8">
+                    <h4 class="text-2xl font-bold text-yellow-500">Дворец Ак-Сарай</h4>
+                    <p class="text-sm text-gray-300 mt-2">"Если сомневаешься в нашем величии — взгляни на наши постройки". Резиденция в Шахрисабзе.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ИНТЕРЕСНЫЕ ФАКТЫ (FACTS) -->
+    <section class="py-24 bg-slate-900/60">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 gold-gradient">Знаете ли вы, что...</h2>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 glass-card p-6 rounded-xl" data-aos="fade-left">
+                        <span class="text-yellow-500 font-bold text-2xl">01.</span>
+                        <p class="text-gray-300 text-lg">Амир Темур был выдающимся шахматистом и даже играл в "усовершенствованные" им самим шахматы (Шахматы Тамерлана).</p>
+                    </div>
+                    <div class="flex items-start gap-4 glass-card p-6 rounded-xl" data-aos="fade-left" data-aos-delay="200">
+                        <span class="text-yellow-500 font-bold text-2xl">02.</span>
+                        <p class="text-gray-300 text-lg">Он свободно владел несколькими языками, включая тюркский и персидский, и очень ценил общение с историками и учеными.</p>
+                    </div>
+                    <div class="flex items-start gap-4 glass-card p-6 rounded-xl" data-aos="fade-left" data-aos-delay="400">
+                        <span class="text-yellow-500 font-bold text-2xl">03.</span>
+                        <p class="text-gray-300 text-lg">При его дворе работали лучшие умы того времени, что заложило фундамент для эпохи Темуридского Ренессанса.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ЗАКЛЮЧЕНИЕ (CONCLUSION) -->
+    <footer class="py-24 text-center">
+        <div class="container mx-auto px-4" data-aos="zoom-in">
+            <h2 class="text-5xl font-bold mb-8 gold-gradient">Светлая Память</h2>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                Амир Темур оставил неизгладимый след в мировой истории. Его вклад в развитие государственности, культуры и науки Средней Азии признан во всем мире. Его имя — символ гордости и достоинства Узбекистана.
+            </p>
+            <div class="mt-16 divider"></div>
+            <p class="mt-8 text-gray-600">Muxammad umar</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1200,
+            once: false,
+            mirror: true
+        });
+    </script>
+</body>
+</html>
